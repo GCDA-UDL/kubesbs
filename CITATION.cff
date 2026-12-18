@@ -30,13 +30,13 @@ authors:
     family-names: Guirado
     orcid: "https://orcid.org/0000-0003-1352-9555"
     affiliation: "SEMBAC, Universitat de Lleida, Edifici CREA, C/Pere de Cabrera s/n. 25001 Lleida (Spain)"
-  - given-names: Vitor
+  - given-names: Vitor L.
     family-names: da Silva
     orcid: "https://orcid.org/0000-0002-3296-2752"
     email: vitor.dasilva@udl.cat
     affiliation: "SEMBAC, Universitat de Lleida, Edifici CREA, C/Pere de Cabrera s/n. 25001 Lleida (Spain)"
 contact:
-  - given-names: Vitor
+  - given-names: Vitor L.
     family-names: da Silva
     email: vitor.dasilva@udl.cat
     orcid: "https://orcid.org/0000-0002-3296-2752"
@@ -44,8 +44,8 @@ license: Apache-2.0
 repository-code: "https://github.com/GCDA-UDL/kubesbs"
 # DOI: the earlier Zenodo record (k8s-sims) was deleted; v0.3.0 is the first
 # KubeSBS release, archived on Zenodo under a new DOI (concept DOI to be added here).
-version: 0.4.0
-date-released: "2026-10-29"
+version: 0.5.0
+date-released: "2026-12-18"
 keywords:
   - KubeSBS
   - Kubernetes

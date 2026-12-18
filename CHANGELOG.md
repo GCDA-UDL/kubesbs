@@ -3,6 +3,46 @@
 All notable changes to KubeSBS (formerly the GCDA fork of k8s-sims). The original
 toolkit by Matias Medina (TFG UdL 2025) is tagged **`v0.1`** and is the baseline below.
 
+## [v0.5.0] — kcs check and audit fixes (2026-12-18)
+
+### Added
+
+- `modules/kcs`: `KCS_GPU=0` drops the trace's GPU counts (the other tools see only CPU
+  and memory); `KCS_HORIZON=<s>` stops the simulation after `s` simulated seconds, so
+  that with pods longer than the horizon the pods still pending are those kcs could not
+  place. Defaults are unchanged (60-s pods, GPU counts kept, run until every pod has
+  finished). The README explains why a default run never leaves a pod pending.
+- `results-repro/kcs-check-20261109/` and `utils/repro/kcs_check_summary.py`: kcs on the
+  cost-sweep host in three configurations (published; without GPU counts; pods that
+  never finish), big and benchmark, three runs each.
+- `results-repro/fidelity-20261029/spoofing02-steptest/`: logs and scripts of the
+  200/300/500-node step test of the real cluster and of the second 200-node run.
+- `results-repro/RUNNER_IMAGE.md`: the June and October runs used the same runner image
+  (ID `49601a9c`, registry digest `162f8e96`); KWOK ran kwokctl's default Kubernetes 1.33
+  in the cost sweep; provenance of the OpenSimulator and kcs binaries.
+- `utils/repro/fidelity_report.py`: exact permutation test of the simulator runs against
+  the real runs, and per-run negative latencies and pod creation rate.
+
+### Changed
+
+- `utils/repro/paper_tables.py`: coefficient of variation with the sample standard
+  deviation (n − 1); `summary.txt` adds per-session medians.
+- `utils/repro/run_sweep.sh`: forwards `KCS_DURATION`, `KCS_GPU`, `KCS_HORIZON`, can mount
+  another kcs binary (`KCS_BIN`), and records the kcs settings, the binary's sha256 and
+  the memory threshold in `RUN_INFO`.
+- `DATASETS.md`: `-i` writes disjoint slices; `data/big` comes from the June 2025
+  generator and is shipped as is.
+- Author metadata: "Josep L. Lérida" and "Vitor L. da Silva".
+
+### Fixed
+
+- `kube-director.sh` and `kube-run.sh` are executable in git: a fresh Linux clone
+  failed in `run_sweep.sh` with exit 126.
+- `modules/kcs/module.sh` counted a run that failed before writing metrics as a run with
+  no unscheduled pod; it now logs an error and counts every pod as unscheduled, and
+  passes the new flags only when they differ from the defaults, so the binary of the
+  published runs still works.
+
 ## [v0.4.0] — Fidelity study (2026-10-29)
 
 ### Added
