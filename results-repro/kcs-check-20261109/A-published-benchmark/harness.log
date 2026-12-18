@@ -1,0 +1,61 @@
+[2026-11-09 17:04:49] [INFO] Loading modules...
+[2026-11-09 17:04:49] [INFO] Modules loaded: kcs
+[2026-11-09 17:04:49] [INFO] [Run all] - Received arguments: -n 1 -o /tmp -e /data/test
+[2026-11-09 17:04:49] [INFO] Starting experiments for kcs
+[2026-11-09 17:04:49] [INFO] Received arguments -m kcs -e /data/test/vanilla -n 1 -s 0 -t 95 -x -1 -o /tmp/kcs.csv
+[2026-11-09 17:04:49] [INFO] kcs: pfn k8s-cluster-simulator (kcs) module loaded!
+[2026-11-09 17:04:49] [INFO] kcs: Simulation started with mode: kcs
+[2026-11-09 17:04:49] [INFO] kcs: Runs per experiment: 1
+[2026-11-09 17:04:49] [INFO] kcs: Results file: /tmp/kcs.csv
+[2026-11-09 17:04:49] [INFO] kcs: Node file: /data/test/vanilla/nodes-1.yaml
+[2026-11-09 17:04:49] [INFO] kcs: Pod file: /data/test/vanilla/pods-1.yaml
+[2026-11-09 17:04:49] [INFO] kcs: Starting run 1 for 1 nodes...
+[2026-11-09 17:04:49] [INFO] kcs: Starting cluster setup...
+[2026-11-09 17:04:49] [INFO] kcs: kcs cgroup ready
+[2026-11-09 17:04:49] [INFO] kcs: Cluster setup successful
+[2026-11-09 17:04:49] [INFO] kcs: Starting container tracking...
+[2026-11-09 17:04:49] [INFO] kcs: Running kcs: nodes-1.yaml + pods-1.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 17:04:50] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 17:04:50] [INFO] kcs: kcs cleaned up
+[2026-11-09 17:04:50] [INFO] kcs: All experiments completed. Results written to: /tmp/kcs.csv
+[2026-11-09 17:04:50] [INFO] Experiment for kcs completed
+[2026-11-09 17:04:50] [INFO] Deleting all remaining kind clusters
+[2026-11-09 17:04:50] [INFO] Loading modules...
+[2026-11-09 17:04:50] [INFO] Modules loaded: kcs
+[2026-11-09 17:04:50] [INFO] [Run all] - Received arguments: -e /data/benchmark -n 3 -s 0 -o /results -t 95 -x 7200
+[2026-11-09 17:04:50] [INFO] Starting experiments for kcs
+[2026-11-09 17:04:50] [INFO] Received arguments -m kcs -e /data/benchmark/vanilla -n 3 -s 0 -t 95 -x 7200 -o /results/kcs.csv
+[2026-11-09 17:04:50] [INFO] kcs: pfn k8s-cluster-simulator (kcs) module loaded!
+[2026-11-09 17:04:50] [INFO] kcs: Simulation started with mode: kcs
+[2026-11-09 17:04:50] [INFO] kcs: Runs per experiment: 3
+[2026-11-09 17:04:50] [INFO] kcs: Results file: /results/kcs.csv
+[2026-11-09 17:04:50] [INFO] kcs: Cluster config file: /data/benchmark/vanilla/cluster-4.yaml
+[2026-11-09 17:04:50] [INFO] kcs: Node file: /data/benchmark/vanilla/nodes-4.yaml
+[2026-11-09 17:04:50] [INFO] kcs: Pod file: /data/benchmark/vanilla/pods-4.yaml
+[2026-11-09 17:04:50] [INFO] kcs: Starting run 1 for 4 nodes...
+[2026-11-09 17:04:50] [INFO] kcs: Starting cluster setup...
+[2026-11-09 17:04:50] [INFO] kcs: kcs cgroup ready
+[2026-11-09 17:04:50] [INFO] kcs: Cluster setup successful
+[2026-11-09 17:04:50] [INFO] kcs: Starting container tracking...
+[2026-11-09 17:04:51] [INFO] kcs: Running kcs: nodes-4.yaml + pods-4.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 17:04:51] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 17:04:51] [INFO] kcs: kcs cleaned up
+[2026-11-09 17:04:51] [INFO] kcs: Starting run 2 for 4 nodes...
+[2026-11-09 17:04:51] [INFO] kcs: Starting cluster setup...
+[2026-11-09 17:04:52] [INFO] kcs: kcs cgroup ready
+[2026-11-09 17:04:52] [INFO] kcs: Cluster setup successful
+[2026-11-09 17:04:52] [INFO] kcs: Starting container tracking...
+[2026-11-09 17:04:52] [INFO] kcs: Running kcs: nodes-4.yaml + pods-4.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 17:04:52] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 17:04:53] [INFO] kcs: kcs cleaned up
+[2026-11-09 17:04:53] [INFO] kcs: Starting run 3 for 4 nodes...
+[2026-11-09 17:04:53] [INFO] kcs: Starting cluster setup...
+[2026-11-09 17:04:53] [INFO] kcs: kcs cgroup ready
+[2026-11-09 17:04:53] [INFO] kcs: Cluster setup successful
+[2026-11-09 17:04:53] [INFO] kcs: Starting container tracking...
+[2026-11-09 17:04:53] [INFO] kcs: Running kcs: nodes-4.yaml + pods-4.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 17:04:53] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 17:04:54] [INFO] kcs: kcs cleaned up
+[2026-11-09 17:04:54] [INFO] kcs: All experiments completed. Results written to: /results/kcs.csv
+[2026-11-09 17:04:54] [INFO] Experiment for kcs completed
+[2026-11-09 17:04:54] [INFO] Deleting all remaining kind clusters

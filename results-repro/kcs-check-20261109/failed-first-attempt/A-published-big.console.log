@@ -1,0 +1,771 @@
+==> Preflight: name resolution from a container
+date=2026-11-09T17:52:24+01:00
+host=spoofing.udl.cat
+commit=5080669e22b78b528dcbbcf07a9f6c3ca022e019
+image=thesmuks/k8s-sims@sha256:162f8e963bc29eb224bf0f1f3110e7b7d9159fdf957c7894d8275a500d015ed4
+image_id=sha256:49601a9c8550dd83012a730d2acef735151dce05b1062833f35e81179dbe7adf
+dataset=big
+modules=kcs
+runs=3
+max_time=7200
+dns=host
+neigh_gc_thresh=4096/8192/16384
+kcs_bin_sha256=f0033c13cf8dafb8029a848752385c63f2f1a3b5b92490e0fed8f29928b92770
+kcs_duration=default kcs_gpu=default kcs_horizon=default
+cpus=40
+mem_kb=131125584
+Starting Docker daemon...
+Waiting for dockerd...
+time="2026-11-09T16:52:24.693695848Z" level=info msg="Starting up"
+time="2026-11-09T16:52:24.695060522Z" level=info msg="containerd not running, starting managed containerd"
+time="2026-11-09T16:52:24.696275454Z" level=info msg="started new containerd process" address=/var/run/docker/containerd/containerd.sock module=libcontainerd pid=27
+time="2026-11-09T16:52:24.711470018Z" level=info msg="starting containerd" revision=05044ec0a9a75232cad458027ca83437aae3f4da version=v1.7.27
+time="2026-11-09T16:52:24.728113981Z" level=info msg="loading plugin \"io.containerd.event.v1.exchange\"..." type=io.containerd.event.v1
+time="2026-11-09T16:52:24.728147956Z" level=info msg="loading plugin \"io.containerd.internal.v1.opt\"..." type=io.containerd.internal.v1
+time="2026-11-09T16:52:24.728389449Z" level=info msg="loading plugin \"io.containerd.warning.v1.deprecations\"..." type=io.containerd.warning.v1
+time="2026-11-09T16:52:24.728405268Z" level=info msg="loading plugin \"io.containerd.snapshotter.v1.blockfile\"..." type=io.containerd.snapshotter.v1
+time="2026-11-09T16:52:24.728457290Z" level=info msg="skip loading plugin \"io.containerd.snapshotter.v1.blockfile\"..." error="no scratch file generator: skip plugin" type=io.containerd.snapshotter.v1
+time="2026-11-09T16:52:24.728468025Z" level=info msg="loading plugin \"io.containerd.snapshotter.v1.devmapper\"..." type=io.containerd.snapshotter.v1
+time="2026-11-09T16:52:24.728478759Z" level=info msg="skip loading plugin \"io.containerd.snapshotter.v1.devmapper\"..." error="devmapper not configured: skip plugin" type=io.containerd.snapshotter.v1
+time="2026-11-09T16:52:24.728486754Z" level=info msg="loading plugin \"io.containerd.snapshotter.v1.native\"..." type=io.containerd.snapshotter.v1
+time="2026-11-09T16:52:24.728552348Z" level=info msg="loading plugin \"io.containerd.snapshotter.v1.overlayfs\"..." type=io.containerd.snapshotter.v1
+time="2026-11-09T16:52:24.728741049Z" level=info msg="loading plugin \"io.containerd.snapshotter.v1.aufs\"..." type=io.containerd.snapshotter.v1
+time="2026-11-09T16:52:24.736165842Z" level=info msg="skip loading plugin \"io.containerd.snapshotter.v1.aufs\"..." error="aufs is not supported (modprobe aufs failed: exit status 1 \"Device \\\"aufs\\\" does not exist.\\nmodprobe: can't change directory to '/lib/modules': No such file or directory\\n\"): skip plugin" type=io.containerd.snapshotter.v1
+time="2026-11-09T16:52:24.736192487Z" level=info msg="loading plugin \"io.containerd.snapshotter.v1.zfs\"..." type=io.containerd.snapshotter.v1
+time="2026-11-09T16:52:24.736333339Z" level=info msg="skip loading plugin \"io.containerd.snapshotter.v1.zfs\"..." error="path /var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.zfs must be a zfs filesystem to be used with the zfs snapshotter: skip plugin" type=io.containerd.snapshotter.v1
+time="2026-11-09T16:52:24.736365346Z" level=info msg="loading plugin \"io.containerd.content.v1.content\"..." type=io.containerd.content.v1
+time="2026-11-09T16:52:24.736393366Z" level=info msg="loading plugin \"io.containerd.metadata.v1.bolt\"..." type=io.containerd.metadata.v1
+time="2026-11-09T16:52:24.736485497Z" level=info msg="metadata content store policy set" policy=shared
+time="2026-11-09T16:52:24.737103586Z" level=info msg="loading plugin \"io.containerd.gc.v1.scheduler\"..." type=io.containerd.gc.v1
+time="2026-11-09T16:52:24.737134037Z" level=info msg="loading plugin \"io.containerd.differ.v1.walking\"..." type=io.containerd.differ.v1
+time="2026-11-09T16:52:24.737147131Z" level=info msg="loading plugin \"io.containerd.lease.v1.manager\"..." type=io.containerd.lease.v1
+time="2026-11-09T16:52:24.737165444Z" level=info msg="loading plugin \"io.containerd.streaming.v1.manager\"..." type=io.containerd.streaming.v1
+time="2026-11-09T16:52:24.737177243Z" level=info msg="loading plugin \"io.containerd.runtime.v1.linux\"..." type=io.containerd.runtime.v1
+time="2026-11-09T16:52:24.737297607Z" level=info msg="loading plugin \"io.containerd.monitor.v1.cgroups\"..." type=io.containerd.monitor.v1
+time="2026-11-09T16:52:24.737503401Z" level=info msg="loading plugin \"io.containerd.runtime.v2.task\"..." type=io.containerd.runtime.v2
+time="2026-11-09T16:52:24.737613212Z" level=info msg="loading plugin \"io.containerd.runtime.v2.shim\"..." type=io.containerd.runtime.v2
+time="2026-11-09T16:52:24.737626110Z" level=info msg="loading plugin \"io.containerd.sandbox.store.v1.local\"..." type=io.containerd.sandbox.store.v1
+time="2026-11-09T16:52:24.737638015Z" level=info msg="loading plugin \"io.containerd.sandbox.controller.v1.local\"..." type=io.containerd.sandbox.controller.v1
+time="2026-11-09T16:52:24.737654546Z" level=info msg="loading plugin \"io.containerd.service.v1.containers-service\"..." type=io.containerd.service.v1
+time="2026-11-09T16:52:24.737666985Z" level=info msg="loading plugin \"io.containerd.service.v1.content-service\"..." type=io.containerd.service.v1
+time="2026-11-09T16:52:24.737679116Z" level=info msg="loading plugin \"io.containerd.service.v1.diff-service\"..." type=io.containerd.service.v1
+time="2026-11-09T16:52:24.737691812Z" level=info msg="loading plugin \"io.containerd.service.v1.images-service\"..." type=io.containerd.service.v1
+time="2026-11-09T16:52:24.737704881Z" level=info msg="loading plugin \"io.containerd.service.v1.introspection-service\"..." type=io.containerd.service.v1
+time="2026-11-09T16:52:24.737717043Z" level=info msg="loading plugin \"io.containerd.service.v1.namespaces-service\"..." type=io.containerd.service.v1
+time="2026-11-09T16:52:24.737728185Z" level=info msg="loading plugin \"io.containerd.service.v1.snapshots-service\"..." type=io.containerd.service.v1
+time="2026-11-09T16:52:24.737746690Z" level=info msg="loading plugin \"io.containerd.service.v1.tasks-service\"..." type=io.containerd.service.v1
+time="2026-11-09T16:52:24.737765266Z" level=info msg="loading plugin \"io.containerd.grpc.v1.containers\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:52:24.737777397Z" level=info msg="loading plugin \"io.containerd.grpc.v1.content\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:52:24.737794626Z" level=info msg="loading plugin \"io.containerd.grpc.v1.diff\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:52:24.737810349Z" level=info msg="loading plugin \"io.containerd.grpc.v1.events\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:52:24.737829897Z" level=info msg="loading plugin \"io.containerd.grpc.v1.images\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:52:24.737843287Z" level=info msg="loading plugin \"io.containerd.grpc.v1.introspection\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:52:24.737858691Z" level=info msg="loading plugin \"io.containerd.grpc.v1.leases\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:52:24.737873127Z" level=info msg="loading plugin \"io.containerd.grpc.v1.namespaces\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:52:24.737884953Z" level=info msg="loading plugin \"io.containerd.grpc.v1.sandbox-controllers\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:52:24.737899235Z" level=info msg="loading plugin \"io.containerd.grpc.v1.sandboxes\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:52:24.737910239Z" level=info msg="loading plugin \"io.containerd.grpc.v1.snapshots\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:52:24.737921267Z" level=info msg="loading plugin \"io.containerd.grpc.v1.streaming\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:52:24.737932414Z" level=info msg="loading plugin \"io.containerd.grpc.v1.tasks\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:52:24.737947160Z" level=info msg="loading plugin \"io.containerd.transfer.v1.local\"..." type=io.containerd.transfer.v1
+time="2026-11-09T16:52:24.737970738Z" level=info msg="loading plugin \"io.containerd.grpc.v1.transfer\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:52:24.737982365Z" level=info msg="loading plugin \"io.containerd.grpc.v1.version\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:52:24.737992893Z" level=info msg="loading plugin \"io.containerd.internal.v1.restart\"..." type=io.containerd.internal.v1
+time="2026-11-09T16:52:24.738030213Z" level=info msg="loading plugin \"io.containerd.tracing.processor.v1.otlp\"..." type=io.containerd.tracing.processor.v1
+time="2026-11-09T16:52:24.738044948Z" level=info msg="skip loading plugin \"io.containerd.tracing.processor.v1.otlp\"..." error="skip plugin: tracing endpoint not configured" type=io.containerd.tracing.processor.v1
+time="2026-11-09T16:52:24.738053630Z" level=info msg="loading plugin \"io.containerd.internal.v1.tracing\"..." type=io.containerd.internal.v1
+time="2026-11-09T16:52:24.738064468Z" level=info msg="skip loading plugin \"io.containerd.internal.v1.tracing\"..." error="skip plugin: tracing endpoint not configured" type=io.containerd.internal.v1
+time="2026-11-09T16:52:24.738072500Z" level=info msg="loading plugin \"io.containerd.grpc.v1.healthcheck\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:52:24.738083508Z" level=info msg="loading plugin \"io.containerd.nri.v1.nri\"..." type=io.containerd.nri.v1
+time="2026-11-09T16:52:24.738093572Z" level=info msg="NRI interface is disabled by configuration."
+time="2026-11-09T16:52:24.738322768Z" level=info msg=serving... address=/var/run/docker/containerd/containerd-debug.sock
+time="2026-11-09T16:52:24.738393446Z" level=info msg=serving... address=/var/run/docker/containerd/containerd.sock.ttrpc
+time="2026-11-09T16:52:24.738457058Z" level=info msg=serving... address=/var/run/docker/containerd/containerd.sock
+time="2026-11-09T16:52:24.738482951Z" level=info msg="containerd successfully booted in 0.027865s"
+time="2026-11-09T16:52:24.749301706Z" level=info msg="OTEL tracing is not configured, using no-op tracer provider"
+time="2026-11-09T16:52:24.749444718Z" level=info msg="CDI directory does not exist, skipping: failed to monitor for changes: no such file or directory" dir=/var/run/cdi
+time="2026-11-09T16:52:24.749458615Z" level=info msg="CDI directory does not exist, skipping: failed to monitor for changes: no such file or directory" dir=/etc/cdi
+time="2026-11-09T16:52:24.757858050Z" level=info msg="Creating a containerd client" address=/var/run/docker/containerd/containerd.sock timeout=1m0s
+time="2026-11-09T16:52:24.763909965Z" level=info msg="Loading containers: start."
+time="2026-11-09T16:52:24.865195214Z" level=info msg="Loading containers: done."
+time="2026-11-09T16:52:24.871746909Z" level=info msg="Docker daemon" commit=5beb93d containerd-snapshotter=false storage-driver=overlay2 version=28.3.1
+time="2026-11-09T16:52:24.871828329Z" level=info msg="Initializing buildkit"
+time="2026-11-09T16:52:24.889887302Z" level=info msg="Completed buildkit initialization"
+time="2026-11-09T16:52:24.894777336Z" level=info msg="Daemon has completed initialization"
+time="2026-11-09T16:52:24.894833516Z" level=info msg="API listen on /var/run/docker.sock"
+v0.4.0: Pulling from scheduler-simulator/debuggable-scheduler
+5843afab3874: Pulling fs layer
+1a14b7927372: Pulling fs layer
+5b5fbcf7a2a4: Pulling fs layer
+5843afab3874: Download complete
+5843afab3874: Pull complete
+1a14b7927372: Verifying Checksum
+1a14b7927372: Download complete
+5b5fbcf7a2a4: Verifying Checksum
+5b5fbcf7a2a4: Download complete
+1a14b7927372: Pull complete
+5b5fbcf7a2a4: Pull complete
+Digest: sha256:eec8c33b5f03161909ef2c7ae13c3c0a0916adbe5eab113ddcf72bef1e15e5d0
+Status: Downloaded newer image for registry.k8s.io/scheduler-simulator/debuggable-scheduler:v0.4.0
+registry.k8s.io/scheduler-simulator/debuggable-scheduler:v0.4.0
+v0.4.0: Pulling from scheduler-simulator/simulator-backend
+5843afab3874: Already exists
+497acda3e61c: Pulling fs layer
+498e0675c408: Pulling fs layer
+497acda3e61c: Download complete
+498e0675c408: Verifying Checksum
+498e0675c408: Download complete
+497acda3e61c: Pull complete
+498e0675c408: Pull complete
+Digest: sha256:d69a9c0f8e33ad087553036d5934d9ecd90270526d99ac969f88f84edeb6cd9f
+Status: Downloaded newer image for registry.k8s.io/scheduler-simulator/simulator-backend:v0.4.0
+registry.k8s.io/scheduler-simulator/simulator-backend:v0.4.0
+3.5.21-0: Pulling from etcd
+3d78e577de35: Pulling fs layer
+bfb59b82a9b6: Pulling fs layer
+4eff9a62d888: Pulling fs layer
+a62778643d56: Pulling fs layer
+7c12895b777b: Pulling fs layer
+3214acf345c0: Pulling fs layer
+5664b15f108b: Pulling fs layer
+0bab15eea81d: Pulling fs layer
+4aa0ea1413d3: Pulling fs layer
+da7816fa955e: Pulling fs layer
+9aee425378d2: Pulling fs layer
+52e1183aebc2: Pulling fs layer
+0038afa1c30b: Pulling fs layer
+ab568a899932: Pulling fs layer
+7c12895b777b: Waiting
+3214acf345c0: Waiting
+ab568a899932: Waiting
+9aee425378d2: Waiting
+5664b15f108b: Waiting
+52e1183aebc2: Waiting
+0bab15eea81d: Waiting
+0038afa1c30b: Waiting
+4aa0ea1413d3: Waiting
+da7816fa955e: Waiting
+a62778643d56: Waiting
+bfb59b82a9b6: Verifying Checksum
+bfb59b82a9b6: Download complete
+3d78e577de35: Verifying Checksum
+3d78e577de35: Pull complete
+bfb59b82a9b6: Pull complete
+4eff9a62d888: Download complete
+a62778643d56: Verifying Checksum
+a62778643d56: Download complete
+7c12895b777b: Verifying Checksum
+7c12895b777b: Download complete
+3214acf345c0: Download complete
+4eff9a62d888: Pull complete
+a62778643d56: Pull complete
+7c12895b777b: Pull complete
+3214acf345c0: Pull complete
+5664b15f108b: Verifying Checksum
+5664b15f108b: Download complete
+5664b15f108b: Pull complete
+0bab15eea81d: Verifying Checksum
+0bab15eea81d: Download complete
+0bab15eea81d: Pull complete
+4aa0ea1413d3: Verifying Checksum
+4aa0ea1413d3: Download complete
+4aa0ea1413d3: Pull complete
+da7816fa955e: Download complete
+da7816fa955e: Pull complete
+9aee425378d2: Verifying Checksum
+9aee425378d2: Download complete
+9aee425378d2: Pull complete
+52e1183aebc2: Download complete
+52e1183aebc2: Pull complete
+ab568a899932: Verifying Checksum
+ab568a899932: Download complete
+0038afa1c30b: Verifying Checksum
+0038afa1c30b: Download complete
+0038afa1c30b: Pull complete
+ab568a899932: Pull complete
+Digest: sha256:d58c035df557080a27387d687092e3fc2b64c6d0e3162dc51453a115f847d121
+Status: Downloaded newer image for registry.k8s.io/etcd:3.5.21-0
+registry.k8s.io/etcd:3.5.21-0
+v1.29.0: Pulling from kube-apiserver
+3d17c666b2a2: Pulling fs layer
+e5dbef90bae3: Pulling fs layer
+2047f8b74670: Pulling fs layer
+fcb6f6d2c998: Pulling fs layer
+e8c73c638ae9: Pulling fs layer
+1e3d9b7d1452: Pulling fs layer
+4aa0ea1413d3: Pulling fs layer
+65efb1cabba4: Pulling fs layer
+13547472c521: Pulling fs layer
+8870b5b0e9c8: Pulling fs layer
+b3e77fa5ee8a: Pulling fs layer
+fcb6f6d2c998: Waiting
+e8c73c638ae9: Waiting
+1e3d9b7d1452: Waiting
+4aa0ea1413d3: Waiting
+65efb1cabba4: Waiting
+13547472c521: Waiting
+8870b5b0e9c8: Waiting
+b3e77fa5ee8a: Waiting
+e5dbef90bae3: Verifying Checksum
+e5dbef90bae3: Download complete
+3d17c666b2a2: Download complete
+3d17c666b2a2: Pull complete
+e5dbef90bae3: Pull complete
+2047f8b74670: Verifying Checksum
+2047f8b74670: Download complete
+fcb6f6d2c998: Verifying Checksum
+fcb6f6d2c998: Download complete
+e8c73c638ae9: Verifying Checksum
+e8c73c638ae9: Download complete
+1e3d9b7d1452: Verifying Checksum
+1e3d9b7d1452: Download complete
+2047f8b74670: Pull complete
+fcb6f6d2c998: Pull complete
+e8c73c638ae9: Pull complete
+4aa0ea1413d3: Verifying Checksum
+4aa0ea1413d3: Download complete
+1e3d9b7d1452: Pull complete
+4aa0ea1413d3: Pull complete
+65efb1cabba4: Download complete
+65efb1cabba4: Pull complete
+13547472c521: Verifying Checksum
+13547472c521: Download complete
+13547472c521: Pull complete
+8870b5b0e9c8: Verifying Checksum
+8870b5b0e9c8: Download complete
+8870b5b0e9c8: Pull complete
+b3e77fa5ee8a: Verifying Checksum
+b3e77fa5ee8a: Download complete
+b3e77fa5ee8a: Pull complete
+Digest: sha256:921d9d4cda40bd481283375d39d12b24f51281682ae41f6da47f69cb072643bc
+Status: Downloaded newer image for registry.k8s.io/kube-apiserver:v1.29.0
+registry.k8s.io/kube-apiserver:v1.29.0
+v1.29.0: Pulling from kube-controller-manager
+3d17c666b2a2: Already exists
+e5dbef90bae3: Already exists
+2047f8b74670: Already exists
+fcb6f6d2c998: Already exists
+e8c73c638ae9: Already exists
+1e3d9b7d1452: Already exists
+4aa0ea1413d3: Already exists
+65efb1cabba4: Already exists
+13547472c521: Already exists
+8870b5b0e9c8: Already exists
+ce85dc38e57d: Pulling fs layer
+ce85dc38e57d: Download complete
+ce85dc38e57d: Pull complete
+Digest: sha256:d1e38ea25b27e57b41995ef59ad76dd33481853a5b8d1a91abb7a8be32b7e7da
+Status: Downloaded newer image for registry.k8s.io/kube-controller-manager:v1.29.0
+registry.k8s.io/kube-controller-manager:v1.29.0
+v1.29.0: Pulling from kube-scheduler
+3d17c666b2a2: Already exists
+e5dbef90bae3: Already exists
+2047f8b74670: Already exists
+fcb6f6d2c998: Already exists
+e8c73c638ae9: Already exists
+1e3d9b7d1452: Already exists
+4aa0ea1413d3: Already exists
+65efb1cabba4: Already exists
+13547472c521: Already exists
+8870b5b0e9c8: Already exists
+88535724a63c: Pulling fs layer
+88535724a63c: Verifying Checksum
+88535724a63c: Download complete
+88535724a63c: Pull complete
+Digest: sha256:5df310234e4f9463b15d166778d697830a51c0037ff28a1759daaad2d3cde991
+Status: Downloaded newer image for registry.k8s.io/kube-scheduler:v1.29.0
+registry.k8s.io/kube-scheduler:v1.29.0
+v0.5.1-k8s.v1.29.0: Pulling from kwok/cluster
+4abcf2066143: Pulling fs layer
+7b99cd959a1e: Pulling fs layer
+304820724804: Pulling fs layer
+22763785c70f: Pulling fs layer
+c97967c4e378: Pulling fs layer
+22763785c70f: Waiting
+c97967c4e378: Waiting
+304820724804: Verifying Checksum
+304820724804: Download complete
+4abcf2066143: Verifying Checksum
+4abcf2066143: Download complete
+4abcf2066143: Pull complete
+22763785c70f: Verifying Checksum
+22763785c70f: Download complete
+c97967c4e378: Verifying Checksum
+c97967c4e378: Download complete
+7b99cd959a1e: Verifying Checksum
+7b99cd959a1e: Download complete
+7b99cd959a1e: Pull complete
+304820724804: Pull complete
+22763785c70f: Pull complete
+c97967c4e378: Pull complete
+Digest: sha256:a14ee4ae9a73df0a6c754c810f76e5fadd6c7030063717ac88c4da9636c0ae01
+Status: Downloaded newer image for registry.k8s.io/kwok/cluster:v0.5.1-k8s.v1.29.0
+registry.k8s.io/kwok/cluster:v0.5.1-k8s.v1.29.0
+v1.29.0: Pulling from kindest/node
+f86a56ded609: Pulling fs layer
+21d80cabdb53: Pulling fs layer
+f86a56ded609: Verifying Checksum
+f86a56ded609: Download complete
+21d80cabdb53: Verifying Checksum
+21d80cabdb53: Download complete
+f86a56ded609: Pull complete
+21d80cabdb53: Pull complete
+Digest: sha256:eaa1450915475849a73a9227b8f201df25e55e268e5d619312131292e324d570
+Status: Downloaded newer image for kindest/node:v1.29.0
+docker.io/kindest/node:v1.29.0
+  _  __     _          _____  _               _             
+ | |/ /    | |        |  __ \(_)             | |            
+ | ' /_   _| |__   ___| |  | |_ _ __ ___  ___| |_ ___  _ __ 
+ |  <| | | | '_ \ / _ \ |  | | | '__/ _ \/ __| __/ _ \| '__|
+ | . \ |_| | |_) |  __/ |__| | | | |  __/ (__| || (_) | |   
+ |_|\_\__,_|_.__/ \___|_____/|_|_|  \___|\___|\__\___/|_|   
+------------------------------------------------------------
+[2026-11-09 16:53:00] [INFO] Loading modules...
+[2026-11-09 16:53:00] [INFO] Modules loaded: kcs
+[2026-11-09 16:53:00] [INFO] [Run all] - Received arguments: -n 1 -o /tmp -e /data/test
+[2026-11-09 16:53:00] [INFO] Starting experiments for kcs
+  _  __     _          _____             
+ | |/ /    | |        |  __ \            
+ | ' /_   _| |__   ___| |__) |   _ _ __  
+ |  <| | | | '_ \ / _ \  _  / | | | '_ \ 
+ | . \ |_| | |_) |  __/ | \ \ |_| | | | |
+ |_|\_\__,_|_.__/ \___|_|  \_\__,_|_| |_|
+------------------------------------------
+[2026-11-09 16:53:00] [INFO] Received arguments -m kcs -e /data/test/vanilla -n 1 -s 0 -t 95 -x -1 -o /tmp/kcs.csv
+[2026-11-09 16:53:00] [INFO] kcs: pfn k8s-cluster-simulator (kcs) module loaded!
+[2026-11-09 16:53:00] [INFO] kcs: Simulation started with mode: kcs
+[2026-11-09 16:53:00] [INFO] kcs: Runs per experiment: 1
+[2026-11-09 16:53:00] [INFO] kcs: Results file: /tmp/kcs.csv
+[2026-11-09 16:53:00] [INFO] kcs: Node file: /data/test/vanilla/nodes-1.yaml
+[2026-11-09 16:53:00] [INFO] kcs: Pod file: /data/test/vanilla/pods-1.yaml
+[2026-11-09 16:53:00] [INFO] kcs: Starting run 1 for 1 nodes...
+[2026-11-09 16:53:00] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:00] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:00] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:00] [INFO] kcs: Starting container tracking...
+kcs config: 1 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:00] [INFO] kcs: Running kcs: nodes-1.yaml + pods-1.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:00] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:00] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:01] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:01] [INFO] kcs: All experiments completed. Results written to: /tmp/kcs.csv
+[2026-11-09 16:53:01] [INFO] Experiment for kcs completed
+[2026-11-09 16:53:01] [INFO] Deleting all remaining kind clusters
+  _  __     _          _____  _               _             
+ | |/ /    | |        |  __ \(_)             | |            
+ | ' /_   _| |__   ___| |  | |_ _ __ ___  ___| |_ ___  _ __ 
+ |  <| | | | '_ \ / _ \ |  | | | '__/ _ \/ __| __/ _ \| '__|
+ | . \ |_| | |_) |  __/ |__| | | | |  __/ (__| || (_) | |   
+ |_|\_\__,_|_.__/ \___|_____/|_|_|  \___|\___|\__\___/|_|   
+------------------------------------------------------------
+[2026-11-09 16:53:01] [INFO] Loading modules...
+[2026-11-09 16:53:01] [INFO] Modules loaded: kcs
+[2026-11-09 16:53:01] [INFO] [Run all] - Received arguments: -e /data/big -n 3 -s 0 -o /results -t 95 -x 7200
+[2026-11-09 16:53:01] [INFO] Starting experiments for kcs
+  _  __     _          _____             
+ | |/ /    | |        |  __ \            
+ | ' /_   _| |__   ___| |__) |   _ _ __  
+ |  <| | | | '_ \ / _ \  _  / | | | '_ \ 
+ | . \ |_| | |_) |  __/ | \ \ |_| | | | |
+ |_|\_\__,_|_.__/ \___|_|  \_\__,_|_| |_|
+------------------------------------------
+[2026-11-09 16:53:01] [INFO] Received arguments -m kcs -e /data/big/vanilla -n 3 -s 0 -t 95 -x 7200 -o /results/kcs.csv
+[2026-11-09 16:53:01] [INFO] kcs: pfn k8s-cluster-simulator (kcs) module loaded!
+[2026-11-09 16:53:01] [INFO] kcs: Simulation started with mode: kcs
+[2026-11-09 16:53:01] [INFO] kcs: Runs per experiment: 3
+[2026-11-09 16:53:01] [INFO] kcs: Results file: /results/kcs.csv
+[2026-11-09 16:53:01] [INFO] kcs: Node file: /data/big/vanilla/nodes-100.yaml
+[2026-11-09 16:53:01] [INFO] kcs: Pod file: /data/big/vanilla/pods-100.yaml
+[2026-11-09 16:53:01] [INFO] kcs: Starting run 1 for 100 nodes...
+[2026-11-09 16:53:01] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:01] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:01] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:01] [INFO] kcs: Starting container tracking...
+kcs config: 100 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:02] [INFO] kcs: Running kcs: nodes-100.yaml + pods-100.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:02] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:02] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:02] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:02] [INFO] kcs: Starting run 2 for 100 nodes...
+[2026-11-09 16:53:02] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:02] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:02] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:02] [INFO] kcs: Starting container tracking...
+kcs config: 100 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:03] [INFO] kcs: Running kcs: nodes-100.yaml + pods-100.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:03] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:03] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:03] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:03] [INFO] kcs: Starting run 3 for 100 nodes...
+[2026-11-09 16:53:03] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:03] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:03] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:03] [INFO] kcs: Starting container tracking...
+kcs config: 100 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:04] [INFO] kcs: Running kcs: nodes-100.yaml + pods-100.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:04] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:04] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:05] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:05] [INFO] kcs: Node file: /data/big/vanilla/nodes-200.yaml
+[2026-11-09 16:53:05] [INFO] kcs: Pod file: /data/big/vanilla/pods-200.yaml
+[2026-11-09 16:53:05] [INFO] kcs: Starting run 1 for 200 nodes...
+[2026-11-09 16:53:05] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:05] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:05] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:05] [INFO] kcs: Starting container tracking...
+kcs config: 200 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:05] [INFO] kcs: Running kcs: nodes-200.yaml + pods-200.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:05] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:05] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:06] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:06] [INFO] kcs: Starting run 2 for 200 nodes...
+[2026-11-09 16:53:06] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:06] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:06] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:06] [INFO] kcs: Starting container tracking...
+kcs config: 200 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:06] [INFO] kcs: Running kcs: nodes-200.yaml + pods-200.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:06] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:06] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:07] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:07] [INFO] kcs: Starting run 3 for 200 nodes...
+[2026-11-09 16:53:07] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:07] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:07] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:07] [INFO] kcs: Starting container tracking...
+kcs config: 200 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:07] [INFO] kcs: Running kcs: nodes-200.yaml + pods-200.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:07] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:07] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:08] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:08] [INFO] kcs: Node file: /data/big/vanilla/nodes-300.yaml
+[2026-11-09 16:53:08] [INFO] kcs: Pod file: /data/big/vanilla/pods-300.yaml
+[2026-11-09 16:53:08] [INFO] kcs: Starting run 1 for 300 nodes...
+[2026-11-09 16:53:08] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:08] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:08] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:08] [INFO] kcs: Starting container tracking...
+kcs config: 300 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:08] [INFO] kcs: Running kcs: nodes-300.yaml + pods-300.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:08] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:08] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:09] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:09] [INFO] kcs: Starting run 2 for 300 nodes...
+[2026-11-09 16:53:09] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:09] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:09] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:09] [INFO] kcs: Starting container tracking...
+kcs config: 300 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:09] [INFO] kcs: Running kcs: nodes-300.yaml + pods-300.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:09] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:10] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:10] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:10] [INFO] kcs: Starting run 3 for 300 nodes...
+[2026-11-09 16:53:10] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:10] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:10] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:10] [INFO] kcs: Starting container tracking...
+kcs config: 300 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:10] [INFO] kcs: Running kcs: nodes-300.yaml + pods-300.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:11] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:11] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:11] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:11] [INFO] kcs: Node file: /data/big/vanilla/nodes-400.yaml
+[2026-11-09 16:53:11] [INFO] kcs: Pod file: /data/big/vanilla/pods-400.yaml
+[2026-11-09 16:53:11] [INFO] kcs: Starting run 1 for 400 nodes...
+[2026-11-09 16:53:11] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:11] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:11] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:11] [INFO] kcs: Starting container tracking...
+kcs config: 400 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:12] [INFO] kcs: Running kcs: nodes-400.yaml + pods-400.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:12] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:12] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:13] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:13] [INFO] kcs: Starting run 2 for 400 nodes...
+[2026-11-09 16:53:13] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:13] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:13] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:13] [INFO] kcs: Starting container tracking...
+kcs config: 400 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:14] [INFO] kcs: Running kcs: nodes-400.yaml + pods-400.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:14] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:14] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:15] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:15] [INFO] kcs: Starting run 3 for 400 nodes...
+[2026-11-09 16:53:15] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:15] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:15] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:15] [INFO] kcs: Starting container tracking...
+kcs config: 400 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:16] [INFO] kcs: Running kcs: nodes-400.yaml + pods-400.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:16] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:16] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:17] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:17] [INFO] kcs: Node file: /data/big/vanilla/nodes-500.yaml
+[2026-11-09 16:53:17] [INFO] kcs: Pod file: /data/big/vanilla/pods-500.yaml
+[2026-11-09 16:53:17] [INFO] kcs: Starting run 1 for 500 nodes...
+[2026-11-09 16:53:17] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:17] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:17] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:17] [INFO] kcs: Starting container tracking...
+kcs config: 500 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:18] [INFO] kcs: Running kcs: nodes-500.yaml + pods-500.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:18] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:18] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:19] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:19] [INFO] kcs: Starting run 2 for 500 nodes...
+[2026-11-09 16:53:19] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:19] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:19] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:19] [INFO] kcs: Starting container tracking...
+kcs config: 500 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:20] [INFO] kcs: Running kcs: nodes-500.yaml + pods-500.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:20] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:20] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:21] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:21] [INFO] kcs: Starting run 3 for 500 nodes...
+[2026-11-09 16:53:21] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:21] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:21] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:21] [INFO] kcs: Starting container tracking...
+kcs config: 500 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:22] [INFO] kcs: Running kcs: nodes-500.yaml + pods-500.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:22] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:22] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:23] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:23] [INFO] kcs: Node file: /data/big/vanilla/nodes-600.yaml
+[2026-11-09 16:53:23] [INFO] kcs: Pod file: /data/big/vanilla/pods-600.yaml
+[2026-11-09 16:53:23] [INFO] kcs: Starting run 1 for 600 nodes...
+[2026-11-09 16:53:23] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:23] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:23] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:23] [INFO] kcs: Starting container tracking...
+kcs config: 600 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:25] [INFO] kcs: Running kcs: nodes-600.yaml + pods-600.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:25] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:25] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:25] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:25] [INFO] kcs: Starting run 2 for 600 nodes...
+[2026-11-09 16:53:25] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:25] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:25] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:25] [INFO] kcs: Starting container tracking...
+kcs config: 600 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:27] [INFO] kcs: Running kcs: nodes-600.yaml + pods-600.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:27] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:27] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:27] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:27] [INFO] kcs: Starting run 3 for 600 nodes...
+[2026-11-09 16:53:27] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:27] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:27] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:27] [INFO] kcs: Starting container tracking...
+kcs config: 600 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:29] [INFO] kcs: Running kcs: nodes-600.yaml + pods-600.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:29] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:29] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:29] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:29] [INFO] kcs: Node file: /data/big/vanilla/nodes-700.yaml
+[2026-11-09 16:53:29] [INFO] kcs: Pod file: /data/big/vanilla/pods-700.yaml
+[2026-11-09 16:53:29] [INFO] kcs: Starting run 1 for 700 nodes...
+[2026-11-09 16:53:29] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:29] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:29] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:29] [INFO] kcs: Starting container tracking...
+kcs config: 700 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:31] [INFO] kcs: Running kcs: nodes-700.yaml + pods-700.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:31] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:31] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:32] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:32] [INFO] kcs: Starting run 2 for 700 nodes...
+[2026-11-09 16:53:32] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:32] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:32] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:32] [INFO] kcs: Starting container tracking...
+kcs config: 700 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:33] [INFO] kcs: Running kcs: nodes-700.yaml + pods-700.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:33] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:33] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:34] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:34] [INFO] kcs: Starting run 3 for 700 nodes...
+[2026-11-09 16:53:34] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:34] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:34] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:34] [INFO] kcs: Starting container tracking...
+kcs config: 700 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:35] [INFO] kcs: Running kcs: nodes-700.yaml + pods-700.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:35] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:35] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:36] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:36] [INFO] kcs: Node file: /data/big/vanilla/nodes-800.yaml
+[2026-11-09 16:53:36] [INFO] kcs: Pod file: /data/big/vanilla/pods-800.yaml
+[2026-11-09 16:53:36] [INFO] kcs: Starting run 1 for 800 nodes...
+[2026-11-09 16:53:36] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:36] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:36] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:36] [INFO] kcs: Starting container tracking...
+kcs config: 800 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:38] [INFO] kcs: Running kcs: nodes-800.yaml + pods-800.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:38] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:38] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:38] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:38] [INFO] kcs: Starting run 2 for 800 nodes...
+[2026-11-09 16:53:38] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:38] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:38] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:38] [INFO] kcs: Starting container tracking...
+kcs config: 800 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:40] [INFO] kcs: Running kcs: nodes-800.yaml + pods-800.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:40] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:40] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:40] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:40] [INFO] kcs: Starting run 3 for 800 nodes...
+[2026-11-09 16:53:40] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:40] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:40] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:40] [INFO] kcs: Starting container tracking...
+kcs config: 800 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:42] [INFO] kcs: Running kcs: nodes-800.yaml + pods-800.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:42] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:42] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:42] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:42] [INFO] kcs: Node file: /data/big/vanilla/nodes-900.yaml
+[2026-11-09 16:53:42] [INFO] kcs: Pod file: /data/big/vanilla/pods-900.yaml
+[2026-11-09 16:53:42] [INFO] kcs: Starting run 1 for 900 nodes...
+[2026-11-09 16:53:42] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:42] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:42] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:42] [INFO] kcs: Starting container tracking...
+kcs config: 900 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:44] [INFO] kcs: Running kcs: nodes-900.yaml + pods-900.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:44] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:44] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:45] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:45] [INFO] kcs: Starting run 2 for 900 nodes...
+[2026-11-09 16:53:45] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:45] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:45] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:45] [INFO] kcs: Starting container tracking...
+kcs config: 900 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:47] [INFO] kcs: Running kcs: nodes-900.yaml + pods-900.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:47] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:47] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:48] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:48] [INFO] kcs: Starting run 3 for 900 nodes...
+[2026-11-09 16:53:48] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:48] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:48] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:48] [INFO] kcs: Starting container tracking...
+kcs config: 900 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:50] [INFO] kcs: Running kcs: nodes-900.yaml + pods-900.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:50] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:50] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:51] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:51] [INFO] kcs: Node file: /data/big/vanilla/nodes-1000.yaml
+[2026-11-09 16:53:51] [INFO] kcs: Pod file: /data/big/vanilla/pods-1000.yaml
+[2026-11-09 16:53:51] [INFO] kcs: Starting run 1 for 1000 nodes...
+[2026-11-09 16:53:51] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:51] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:51] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:51] [INFO] kcs: Starting container tracking...
+kcs config: 1000 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:54] [INFO] kcs: Running kcs: nodes-1000.yaml + pods-1000.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:54] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:54] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:54] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:54] [INFO] kcs: Starting run 2 for 1000 nodes...
+[2026-11-09 16:53:54] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:54] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:54] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:54] [INFO] kcs: Starting container tracking...
+kcs config: 1000 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:53:57] [INFO] kcs: Running kcs: nodes-1000.yaml + pods-1000.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:57] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:57] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:57] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:57] [INFO] kcs: Starting run 3 for 1000 nodes...
+[2026-11-09 16:53:57] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:57] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:57] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:57] [INFO] kcs: Starting container tracking...
+kcs config: 1000 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:54:00] [INFO] kcs: Running kcs: nodes-1000.yaml + pods-1000.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:54:00] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:54:00] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:54:00] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:54:00] [INFO] kcs: Node file: /data/big/vanilla/nodes-1100.yaml
+[2026-11-09 16:54:00] [INFO] kcs: Pod file: /data/big/vanilla/pods-1100.yaml
+[2026-11-09 16:54:00] [INFO] kcs: Starting run 1 for 1100 nodes...
+[2026-11-09 16:54:00] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:54:00] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:54:00] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:54:00] [INFO] kcs: Starting container tracking...
+kcs config: 1100 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:54:03] [INFO] kcs: Running kcs: nodes-1100.yaml + pods-1100.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:54:03] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:54:03] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:54:03] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:54:03] [INFO] kcs: Starting run 2 for 1100 nodes...
+[2026-11-09 16:54:03] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:54:03] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:54:03] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:54:03] [INFO] kcs: Starting container tracking...
+kcs config: 1100 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:54:06] [INFO] kcs: Running kcs: nodes-1100.yaml + pods-1100.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:54:06] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:54:06] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:54:07] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:54:07] [INFO] kcs: Starting run 3 for 1100 nodes...
+[2026-11-09 16:54:07] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:54:07] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:54:07] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:54:07] [INFO] kcs: Starting container tracking...
+kcs config: 1100 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:54:09] [INFO] kcs: Running kcs: nodes-1100.yaml + pods-1100.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:54:09] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:54:09] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:54:10] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:54:10] [INFO] kcs: Node file: /data/big/vanilla/nodes-1200.yaml
+[2026-11-09 16:54:10] [INFO] kcs: Pod file: /data/big/vanilla/pods-1200.yaml
+[2026-11-09 16:54:10] [INFO] kcs: Starting run 1 for 1200 nodes...
+[2026-11-09 16:54:10] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:54:10] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:54:10] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:54:10] [INFO] kcs: Starting container tracking...
+kcs config: 1213 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:54:12] [INFO] kcs: Running kcs: nodes-1200.yaml + pods-1200.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:54:12] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:54:13] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:54:13] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:54:13] [INFO] kcs: Starting run 2 for 1200 nodes...
+[2026-11-09 16:54:13] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:54:13] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:54:13] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:54:13] [INFO] kcs: Starting container tracking...
+kcs config: 1213 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:54:16] [INFO] kcs: Running kcs: nodes-1200.yaml + pods-1200.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:54:16] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:54:16] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:54:16] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:54:16] [INFO] kcs: Starting run 3 for 1200 nodes...
+[2026-11-09 16:54:16] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:54:16] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:54:16] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:54:16] [INFO] kcs: Starting container tracking...
+kcs config: 1213 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:54:19] [INFO] kcs: Running kcs: nodes-1200.yaml + pods-1200.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:54:19] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:54:19] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:54:19] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:54:19] [INFO] kcs: All experiments completed. Results written to: /results/kcs.csv
+[2026-11-09 16:54:19] [INFO] Experiment for kcs completed
+[2026-11-09 16:54:19] [INFO] Deleting all remaining kind clusters
+==> Done. Results in results-repro/kcs-check-20261109/A-published-big:
+total 44
+drwxr-xr-x. 2 vitor.luiz vitor.luiz    75 Nov  9 17:54 .
+drwxr-xr-x. 6 vitor.luiz vitor.luiz  4096 Nov  9 17:52 ..
+-rw-r--r--. 1 vitor.luiz vitor.luiz   526 Nov  9 17:52 RUN_INFO
+-rw-r--r--. 1 vitor.luiz vitor.luiz     4 Nov  9 17:52 SIM_MODULES
+-rw-r--r--. 1 vitor.luiz vitor.luiz 25726 Nov  9 17:54 harness.log
+-rw-rw-rw-. 1 root       root        1162 Nov  9 17:54 kcs.csv

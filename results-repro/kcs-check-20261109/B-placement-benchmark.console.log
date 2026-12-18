@@ -1,0 +1,411 @@
+==> Preflight: name resolution from a container
+date=2026-11-09T17:51:38+01:00
+host=spoofing.udl.cat
+commit=5080669e22b78b528dcbbcf07a9f6c3ca022e019
+image=thesmuks/k8s-sims@sha256:162f8e963bc29eb224bf0f1f3110e7b7d9159fdf957c7894d8275a500d015ed4
+image_id=sha256:49601a9c8550dd83012a730d2acef735151dce05b1062833f35e81179dbe7adf
+dataset=benchmark
+modules=kcs
+runs=3
+max_time=7200
+dns=host
+neigh_gc_thresh=4096/8192/16384
+kcs_bin_sha256=cab32545f4106696ad6319ebc01fd109c653d34f955c1542ef7238eec4a34a34
+kcs_duration=10000000 kcs_gpu=0 kcs_horizon=120
+cpus=40
+mem_kb=131125584
+Starting Docker daemon...
+Waiting for dockerd...
+time="2026-11-09T16:51:39.232231903Z" level=info msg="Starting up"
+time="2026-11-09T16:51:39.233230080Z" level=info msg="containerd not running, starting managed containerd"
+time="2026-11-09T16:51:39.234333495Z" level=info msg="started new containerd process" address=/var/run/docker/containerd/containerd.sock module=libcontainerd pid=29
+time="2026-11-09T16:51:39.247307723Z" level=info msg="starting containerd" revision=05044ec0a9a75232cad458027ca83437aae3f4da version=v1.7.27
+time="2026-11-09T16:51:39.264801607Z" level=info msg="loading plugin \"io.containerd.event.v1.exchange\"..." type=io.containerd.event.v1
+time="2026-11-09T16:51:39.264837484Z" level=info msg="loading plugin \"io.containerd.internal.v1.opt\"..." type=io.containerd.internal.v1
+time="2026-11-09T16:51:39.265061511Z" level=info msg="loading plugin \"io.containerd.warning.v1.deprecations\"..." type=io.containerd.warning.v1
+time="2026-11-09T16:51:39.265079208Z" level=info msg="loading plugin \"io.containerd.snapshotter.v1.blockfile\"..." type=io.containerd.snapshotter.v1
+time="2026-11-09T16:51:39.265131218Z" level=info msg="skip loading plugin \"io.containerd.snapshotter.v1.blockfile\"..." error="no scratch file generator: skip plugin" type=io.containerd.snapshotter.v1
+time="2026-11-09T16:51:39.265143117Z" level=info msg="loading plugin \"io.containerd.snapshotter.v1.devmapper\"..." type=io.containerd.snapshotter.v1
+time="2026-11-09T16:51:39.265156227Z" level=info msg="skip loading plugin \"io.containerd.snapshotter.v1.devmapper\"..." error="devmapper not configured: skip plugin" type=io.containerd.snapshotter.v1
+time="2026-11-09T16:51:39.265166025Z" level=info msg="loading plugin \"io.containerd.snapshotter.v1.native\"..." type=io.containerd.snapshotter.v1
+time="2026-11-09T16:51:39.265228416Z" level=info msg="loading plugin \"io.containerd.snapshotter.v1.overlayfs\"..." type=io.containerd.snapshotter.v1
+time="2026-11-09T16:51:39.265411533Z" level=info msg="loading plugin \"io.containerd.snapshotter.v1.aufs\"..." type=io.containerd.snapshotter.v1
+time="2026-11-09T16:51:39.273407036Z" level=info msg="skip loading plugin \"io.containerd.snapshotter.v1.aufs\"..." error="aufs is not supported (modprobe aufs failed: exit status 1 \"Device \\\"aufs\\\" does not exist.\\nmodprobe: can't change directory to '/lib/modules': No such file or directory\\n\"): skip plugin" type=io.containerd.snapshotter.v1
+time="2026-11-09T16:51:39.273459651Z" level=info msg="loading plugin \"io.containerd.snapshotter.v1.zfs\"..." type=io.containerd.snapshotter.v1
+time="2026-11-09T16:51:39.273666678Z" level=info msg="skip loading plugin \"io.containerd.snapshotter.v1.zfs\"..." error="path /var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.zfs must be a zfs filesystem to be used with the zfs snapshotter: skip plugin" type=io.containerd.snapshotter.v1
+time="2026-11-09T16:51:39.273678206Z" level=info msg="loading plugin \"io.containerd.content.v1.content\"..." type=io.containerd.content.v1
+time="2026-11-09T16:51:39.273691768Z" level=info msg="loading plugin \"io.containerd.metadata.v1.bolt\"..." type=io.containerd.metadata.v1
+time="2026-11-09T16:51:39.273776648Z" level=info msg="metadata content store policy set" policy=shared
+time="2026-11-09T16:51:39.274406094Z" level=info msg="loading plugin \"io.containerd.gc.v1.scheduler\"..." type=io.containerd.gc.v1
+time="2026-11-09T16:51:39.274440863Z" level=info msg="loading plugin \"io.containerd.differ.v1.walking\"..." type=io.containerd.differ.v1
+time="2026-11-09T16:51:39.274455551Z" level=info msg="loading plugin \"io.containerd.lease.v1.manager\"..." type=io.containerd.lease.v1
+time="2026-11-09T16:51:39.274471120Z" level=info msg="loading plugin \"io.containerd.streaming.v1.manager\"..." type=io.containerd.streaming.v1
+time="2026-11-09T16:51:39.274489538Z" level=info msg="loading plugin \"io.containerd.runtime.v1.linux\"..." type=io.containerd.runtime.v1
+time="2026-11-09T16:51:39.274601856Z" level=info msg="loading plugin \"io.containerd.monitor.v1.cgroups\"..." type=io.containerd.monitor.v1
+time="2026-11-09T16:51:39.274810818Z" level=info msg="loading plugin \"io.containerd.runtime.v2.task\"..." type=io.containerd.runtime.v2
+time="2026-11-09T16:51:39.274912088Z" level=info msg="loading plugin \"io.containerd.runtime.v2.shim\"..." type=io.containerd.runtime.v2
+time="2026-11-09T16:51:39.274925466Z" level=info msg="loading plugin \"io.containerd.sandbox.store.v1.local\"..." type=io.containerd.sandbox.store.v1
+time="2026-11-09T16:51:39.274935602Z" level=info msg="loading plugin \"io.containerd.sandbox.controller.v1.local\"..." type=io.containerd.sandbox.controller.v1
+time="2026-11-09T16:51:39.274947918Z" level=info msg="loading plugin \"io.containerd.service.v1.containers-service\"..." type=io.containerd.service.v1
+time="2026-11-09T16:51:39.274959523Z" level=info msg="loading plugin \"io.containerd.service.v1.content-service\"..." type=io.containerd.service.v1
+time="2026-11-09T16:51:39.274970301Z" level=info msg="loading plugin \"io.containerd.service.v1.diff-service\"..." type=io.containerd.service.v1
+time="2026-11-09T16:51:39.274982181Z" level=info msg="loading plugin \"io.containerd.service.v1.images-service\"..." type=io.containerd.service.v1
+time="2026-11-09T16:51:39.274994781Z" level=info msg="loading plugin \"io.containerd.service.v1.introspection-service\"..." type=io.containerd.service.v1
+time="2026-11-09T16:51:39.275005744Z" level=info msg="loading plugin \"io.containerd.service.v1.namespaces-service\"..." type=io.containerd.service.v1
+time="2026-11-09T16:51:39.275015973Z" level=info msg="loading plugin \"io.containerd.service.v1.snapshots-service\"..." type=io.containerd.service.v1
+time="2026-11-09T16:51:39.275026247Z" level=info msg="loading plugin \"io.containerd.service.v1.tasks-service\"..." type=io.containerd.service.v1
+time="2026-11-09T16:51:39.275042745Z" level=info msg="loading plugin \"io.containerd.grpc.v1.containers\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:51:39.275054339Z" level=info msg="loading plugin \"io.containerd.grpc.v1.content\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:51:39.275064584Z" level=info msg="loading plugin \"io.containerd.grpc.v1.diff\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:51:39.275075506Z" level=info msg="loading plugin \"io.containerd.grpc.v1.events\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:51:39.275087008Z" level=info msg="loading plugin \"io.containerd.grpc.v1.images\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:51:39.275097917Z" level=info msg="loading plugin \"io.containerd.grpc.v1.introspection\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:51:39.275107944Z" level=info msg="loading plugin \"io.containerd.grpc.v1.leases\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:51:39.275119549Z" level=info msg="loading plugin \"io.containerd.grpc.v1.namespaces\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:51:39.275130350Z" level=info msg="loading plugin \"io.containerd.grpc.v1.sandbox-controllers\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:51:39.275151074Z" level=info msg="loading plugin \"io.containerd.grpc.v1.sandboxes\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:51:39.275161615Z" level=info msg="loading plugin \"io.containerd.grpc.v1.snapshots\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:51:39.275171644Z" level=info msg="loading plugin \"io.containerd.grpc.v1.streaming\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:51:39.275182375Z" level=info msg="loading plugin \"io.containerd.grpc.v1.tasks\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:51:39.275194230Z" level=info msg="loading plugin \"io.containerd.transfer.v1.local\"..." type=io.containerd.transfer.v1
+time="2026-11-09T16:51:39.275213373Z" level=info msg="loading plugin \"io.containerd.grpc.v1.transfer\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:51:39.275224354Z" level=info msg="loading plugin \"io.containerd.grpc.v1.version\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:51:39.275235568Z" level=info msg="loading plugin \"io.containerd.internal.v1.restart\"..." type=io.containerd.internal.v1
+time="2026-11-09T16:51:39.275273355Z" level=info msg="loading plugin \"io.containerd.tracing.processor.v1.otlp\"..." type=io.containerd.tracing.processor.v1
+time="2026-11-09T16:51:39.275287052Z" level=info msg="skip loading plugin \"io.containerd.tracing.processor.v1.otlp\"..." error="skip plugin: tracing endpoint not configured" type=io.containerd.tracing.processor.v1
+time="2026-11-09T16:51:39.275295870Z" level=info msg="loading plugin \"io.containerd.internal.v1.tracing\"..." type=io.containerd.internal.v1
+time="2026-11-09T16:51:39.275305159Z" level=info msg="skip loading plugin \"io.containerd.internal.v1.tracing\"..." error="skip plugin: tracing endpoint not configured" type=io.containerd.internal.v1
+time="2026-11-09T16:51:39.275312769Z" level=info msg="loading plugin \"io.containerd.grpc.v1.healthcheck\"..." type=io.containerd.grpc.v1
+time="2026-11-09T16:51:39.275333554Z" level=info msg="loading plugin \"io.containerd.nri.v1.nri\"..." type=io.containerd.nri.v1
+time="2026-11-09T16:51:39.275344153Z" level=info msg="NRI interface is disabled by configuration."
+time="2026-11-09T16:51:39.275571376Z" level=info msg=serving... address=/var/run/docker/containerd/containerd-debug.sock
+time="2026-11-09T16:51:39.275646415Z" level=info msg=serving... address=/var/run/docker/containerd/containerd.sock.ttrpc
+time="2026-11-09T16:51:39.275712303Z" level=info msg=serving... address=/var/run/docker/containerd/containerd.sock
+time="2026-11-09T16:51:39.275733555Z" level=info msg="containerd successfully booted in 0.029110s"
+time="2026-11-09T16:51:39.280575845Z" level=info msg="OTEL tracing is not configured, using no-op tracer provider"
+time="2026-11-09T16:51:39.280706662Z" level=info msg="CDI directory does not exist, skipping: failed to monitor for changes: no such file or directory" dir=/var/run/cdi
+time="2026-11-09T16:51:39.280725492Z" level=info msg="CDI directory does not exist, skipping: failed to monitor for changes: no such file or directory" dir=/etc/cdi
+time="2026-11-09T16:51:39.288805540Z" level=info msg="Creating a containerd client" address=/var/run/docker/containerd/containerd.sock timeout=1m0s
+time="2026-11-09T16:51:39.294913387Z" level=info msg="Loading containers: start."
+time="2026-11-09T16:51:39.394823275Z" level=info msg="Loading containers: done."
+time="2026-11-09T16:51:39.400648175Z" level=info msg="Docker daemon" commit=5beb93d containerd-snapshotter=false storage-driver=overlay2 version=28.3.1
+time="2026-11-09T16:51:39.400726071Z" level=info msg="Initializing buildkit"
+time="2026-11-09T16:51:39.418413352Z" level=info msg="Completed buildkit initialization"
+time="2026-11-09T16:51:39.425101888Z" level=info msg="Daemon has completed initialization"
+time="2026-11-09T16:51:39.425158283Z" level=info msg="API listen on /var/run/docker.sock"
+v0.4.0: Pulling from scheduler-simulator/debuggable-scheduler
+5843afab3874: Pulling fs layer
+1a14b7927372: Pulling fs layer
+5b5fbcf7a2a4: Pulling fs layer
+5843afab3874: Download complete
+5843afab3874: Pull complete
+1a14b7927372: Verifying Checksum
+1a14b7927372: Download complete
+1a14b7927372: Pull complete
+5b5fbcf7a2a4: Verifying Checksum
+5b5fbcf7a2a4: Download complete
+5b5fbcf7a2a4: Pull complete
+Digest: sha256:eec8c33b5f03161909ef2c7ae13c3c0a0916adbe5eab113ddcf72bef1e15e5d0
+Status: Downloaded newer image for registry.k8s.io/scheduler-simulator/debuggable-scheduler:v0.4.0
+registry.k8s.io/scheduler-simulator/debuggable-scheduler:v0.4.0
+v0.4.0: Pulling from scheduler-simulator/simulator-backend
+5843afab3874: Already exists
+497acda3e61c: Pulling fs layer
+498e0675c408: Pulling fs layer
+497acda3e61c: Download complete
+498e0675c408: Verifying Checksum
+498e0675c408: Download complete
+497acda3e61c: Pull complete
+498e0675c408: Pull complete
+Digest: sha256:d69a9c0f8e33ad087553036d5934d9ecd90270526d99ac969f88f84edeb6cd9f
+Status: Downloaded newer image for registry.k8s.io/scheduler-simulator/simulator-backend:v0.4.0
+registry.k8s.io/scheduler-simulator/simulator-backend:v0.4.0
+3.5.21-0: Pulling from etcd
+3d78e577de35: Pulling fs layer
+bfb59b82a9b6: Pulling fs layer
+4eff9a62d888: Pulling fs layer
+a62778643d56: Pulling fs layer
+7c12895b777b: Pulling fs layer
+3214acf345c0: Pulling fs layer
+5664b15f108b: Pulling fs layer
+0bab15eea81d: Pulling fs layer
+4aa0ea1413d3: Pulling fs layer
+da7816fa955e: Pulling fs layer
+9aee425378d2: Pulling fs layer
+52e1183aebc2: Pulling fs layer
+0038afa1c30b: Pulling fs layer
+ab568a899932: Pulling fs layer
+7c12895b777b: Waiting
+3214acf345c0: Waiting
+5664b15f108b: Waiting
+52e1183aebc2: Waiting
+0bab15eea81d: Waiting
+0038afa1c30b: Waiting
+ab568a899932: Waiting
+4aa0ea1413d3: Waiting
+9aee425378d2: Waiting
+da7816fa955e: Waiting
+a62778643d56: Waiting
+bfb59b82a9b6: Verifying Checksum
+bfb59b82a9b6: Download complete
+3d78e577de35: Verifying Checksum
+3d78e577de35: Download complete
+3d78e577de35: Pull complete
+bfb59b82a9b6: Pull complete
+4eff9a62d888: Download complete
+a62778643d56: Verifying Checksum
+a62778643d56: Download complete
+7c12895b777b: Download complete
+3214acf345c0: Verifying Checksum
+3214acf345c0: Download complete
+4eff9a62d888: Pull complete
+a62778643d56: Pull complete
+7c12895b777b: Pull complete
+5664b15f108b: Verifying Checksum
+5664b15f108b: Download complete
+3214acf345c0: Pull complete
+5664b15f108b: Pull complete
+0bab15eea81d: Download complete
+0bab15eea81d: Pull complete
+4aa0ea1413d3: Verifying Checksum
+4aa0ea1413d3: Download complete
+4aa0ea1413d3: Pull complete
+da7816fa955e: Verifying Checksum
+da7816fa955e: Download complete
+da7816fa955e: Pull complete
+9aee425378d2: Pull complete
+52e1183aebc2: Download complete
+52e1183aebc2: Pull complete
+ab568a899932: Verifying Checksum
+ab568a899932: Download complete
+0038afa1c30b: Verifying Checksum
+0038afa1c30b: Download complete
+0038afa1c30b: Pull complete
+ab568a899932: Pull complete
+Digest: sha256:d58c035df557080a27387d687092e3fc2b64c6d0e3162dc51453a115f847d121
+Status: Downloaded newer image for registry.k8s.io/etcd:3.5.21-0
+registry.k8s.io/etcd:3.5.21-0
+v1.29.0: Pulling from kube-apiserver
+3d17c666b2a2: Pulling fs layer
+e5dbef90bae3: Pulling fs layer
+2047f8b74670: Pulling fs layer
+fcb6f6d2c998: Pulling fs layer
+e8c73c638ae9: Pulling fs layer
+1e3d9b7d1452: Pulling fs layer
+4aa0ea1413d3: Pulling fs layer
+65efb1cabba4: Pulling fs layer
+13547472c521: Pulling fs layer
+8870b5b0e9c8: Pulling fs layer
+b3e77fa5ee8a: Pulling fs layer
+fcb6f6d2c998: Waiting
+e8c73c638ae9: Waiting
+1e3d9b7d1452: Waiting
+4aa0ea1413d3: Waiting
+65efb1cabba4: Waiting
+13547472c521: Waiting
+8870b5b0e9c8: Waiting
+b3e77fa5ee8a: Waiting
+e5dbef90bae3: Download complete
+3d17c666b2a2: Verifying Checksum
+3d17c666b2a2: Download complete
+3d17c666b2a2: Pull complete
+2047f8b74670: Verifying Checksum
+2047f8b74670: Download complete
+e5dbef90bae3: Pull complete
+fcb6f6d2c998: Download complete
+e8c73c638ae9: Verifying Checksum
+e8c73c638ae9: Download complete
+1e3d9b7d1452: Download complete
+4aa0ea1413d3: Download complete
+2047f8b74670: Pull complete
+fcb6f6d2c998: Pull complete
+e8c73c638ae9: Pull complete
+1e3d9b7d1452: Pull complete
+4aa0ea1413d3: Pull complete
+65efb1cabba4: Verifying Checksum
+65efb1cabba4: Pull complete
+13547472c521: Verifying Checksum
+13547472c521: Download complete
+13547472c521: Pull complete
+8870b5b0e9c8: Verifying Checksum
+8870b5b0e9c8: Download complete
+8870b5b0e9c8: Pull complete
+b3e77fa5ee8a: Verifying Checksum
+b3e77fa5ee8a: Download complete
+b3e77fa5ee8a: Pull complete
+Digest: sha256:921d9d4cda40bd481283375d39d12b24f51281682ae41f6da47f69cb072643bc
+Status: Downloaded newer image for registry.k8s.io/kube-apiserver:v1.29.0
+registry.k8s.io/kube-apiserver:v1.29.0
+v1.29.0: Pulling from kube-controller-manager
+3d17c666b2a2: Already exists
+e5dbef90bae3: Already exists
+2047f8b74670: Already exists
+fcb6f6d2c998: Already exists
+e8c73c638ae9: Already exists
+1e3d9b7d1452: Already exists
+4aa0ea1413d3: Already exists
+65efb1cabba4: Already exists
+13547472c521: Already exists
+8870b5b0e9c8: Already exists
+ce85dc38e57d: Pulling fs layer
+ce85dc38e57d: Verifying Checksum
+ce85dc38e57d: Download complete
+ce85dc38e57d: Pull complete
+Digest: sha256:d1e38ea25b27e57b41995ef59ad76dd33481853a5b8d1a91abb7a8be32b7e7da
+Status: Downloaded newer image for registry.k8s.io/kube-controller-manager:v1.29.0
+registry.k8s.io/kube-controller-manager:v1.29.0
+v1.29.0: Pulling from kube-scheduler
+3d17c666b2a2: Already exists
+e5dbef90bae3: Already exists
+2047f8b74670: Already exists
+fcb6f6d2c998: Already exists
+e8c73c638ae9: Already exists
+1e3d9b7d1452: Already exists
+4aa0ea1413d3: Already exists
+65efb1cabba4: Already exists
+13547472c521: Already exists
+8870b5b0e9c8: Already exists
+88535724a63c: Pulling fs layer
+88535724a63c: Verifying Checksum
+88535724a63c: Download complete
+88535724a63c: Pull complete
+Digest: sha256:5df310234e4f9463b15d166778d697830a51c0037ff28a1759daaad2d3cde991
+Status: Downloaded newer image for registry.k8s.io/kube-scheduler:v1.29.0
+registry.k8s.io/kube-scheduler:v1.29.0
+v0.5.1-k8s.v1.29.0: Pulling from kwok/cluster
+4abcf2066143: Pulling fs layer
+7b99cd959a1e: Pulling fs layer
+304820724804: Pulling fs layer
+22763785c70f: Pulling fs layer
+c97967c4e378: Pulling fs layer
+22763785c70f: Waiting
+c97967c4e378: Waiting
+304820724804: Verifying Checksum
+304820724804: Download complete
+4abcf2066143: Download complete
+4abcf2066143: Pull complete
+22763785c70f: Verifying Checksum
+22763785c70f: Download complete
+c97967c4e378: Verifying Checksum
+c97967c4e378: Download complete
+7b99cd959a1e: Verifying Checksum
+7b99cd959a1e: Download complete
+7b99cd959a1e: Pull complete
+304820724804: Pull complete
+22763785c70f: Pull complete
+c97967c4e378: Pull complete
+Digest: sha256:a14ee4ae9a73df0a6c754c810f76e5fadd6c7030063717ac88c4da9636c0ae01
+Status: Downloaded newer image for registry.k8s.io/kwok/cluster:v0.5.1-k8s.v1.29.0
+registry.k8s.io/kwok/cluster:v0.5.1-k8s.v1.29.0
+v1.29.0: Pulling from kindest/node
+f86a56ded609: Pulling fs layer
+21d80cabdb53: Pulling fs layer
+f86a56ded609: Download complete
+21d80cabdb53: Verifying Checksum
+21d80cabdb53: Download complete
+f86a56ded609: Pull complete
+21d80cabdb53: Pull complete
+Digest: sha256:eaa1450915475849a73a9227b8f201df25e55e268e5d619312131292e324d570
+Status: Downloaded newer image for kindest/node:v1.29.0
+docker.io/kindest/node:v1.29.0
+  _  __     _          _____  _               _             
+ | |/ /    | |        |  __ \(_)             | |            
+ | ' /_   _| |__   ___| |  | |_ _ __ ___  ___| |_ ___  _ __ 
+ |  <| | | | '_ \ / _ \ |  | | | '__/ _ \/ __| __/ _ \| '__|
+ | . \ |_| | |_) |  __/ |__| | | | |  __/ (__| || (_) | |   
+ |_|\_\__,_|_.__/ \___|_____/|_|_|  \___|\___|\__\___/|_|   
+------------------------------------------------------------
+[2026-11-09 16:52:16] [INFO] Loading modules...
+[2026-11-09 16:52:16] [INFO] Modules loaded: kcs
+[2026-11-09 16:52:16] [INFO] [Run all] - Received arguments: -n 1 -o /tmp -e /data/test
+[2026-11-09 16:52:16] [INFO] Starting experiments for kcs
+  _  __     _          _____             
+ | |/ /    | |        |  __ \            
+ | ' /_   _| |__   ___| |__) |   _ _ __  
+ |  <| | | | '_ \ / _ \  _  / | | | '_ \ 
+ | . \ |_| | |_) |  __/ | \ \ |_| | | | |
+ |_|\_\__,_|_.__/ \___|_|  \_\__,_|_| |_|
+------------------------------------------
+[2026-11-09 16:52:16] [INFO] Received arguments -m kcs -e /data/test/vanilla -n 1 -s 0 -t 95 -x -1 -o /tmp/kcs.csv
+[2026-11-09 16:52:16] [INFO] kcs: pfn k8s-cluster-simulator (kcs) module loaded!
+[2026-11-09 16:52:16] [INFO] kcs: Simulation started with mode: kcs
+[2026-11-09 16:52:16] [INFO] kcs: Runs per experiment: 1
+[2026-11-09 16:52:16] [INFO] kcs: Results file: /tmp/kcs.csv
+[2026-11-09 16:52:16] [INFO] kcs: Node file: /data/test/vanilla/nodes-1.yaml
+[2026-11-09 16:52:16] [INFO] kcs: Pod file: /data/test/vanilla/pods-1.yaml
+[2026-11-09 16:52:16] [INFO] kcs: Starting run 1 for 1 nodes...
+[2026-11-09 16:52:16] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:52:16] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:52:16] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:52:16] [INFO] kcs: Starting container tracking...
+kcs config: 1 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:52:16] [INFO] kcs: Running kcs: nodes-1.yaml + pods-1.yaml (duration 10000000s, gpu 0, horizon 120s)
+[2026-11-09 16:52:16] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:52:17] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:52:17] [INFO] kcs: All experiments completed. Results written to: /tmp/kcs.csv
+[2026-11-09 16:52:17] [INFO] Experiment for kcs completed
+[2026-11-09 16:52:17] [INFO] Deleting all remaining kind clusters
+  _  __     _          _____  _               _             
+ | |/ /    | |        |  __ \(_)             | |            
+ | ' /_   _| |__   ___| |  | |_ _ __ ___  ___| |_ ___  _ __ 
+ |  <| | | | '_ \ / _ \ |  | | | '__/ _ \/ __| __/ _ \| '__|
+ | . \ |_| | |_) |  __/ |__| | | | |  __/ (__| || (_) | |   
+ |_|\_\__,_|_.__/ \___|_____/|_|_|  \___|\___|\__\___/|_|   
+------------------------------------------------------------
+[2026-11-09 16:52:17] [INFO] Loading modules...
+[2026-11-09 16:52:17] [INFO] Modules loaded: kcs
+[2026-11-09 16:52:17] [INFO] [Run all] - Received arguments: -e /data/benchmark -n 3 -s 0 -o /results -t 95 -x 7200
+[2026-11-09 16:52:17] [INFO] Starting experiments for kcs
+  _  __     _          _____             
+ | |/ /    | |        |  __ \            
+ | ' /_   _| |__   ___| |__) |   _ _ __  
+ |  <| | | | '_ \ / _ \  _  / | | | '_ \ 
+ | . \ |_| | |_) |  __/ | \ \ |_| | | | |
+ |_|\_\__,_|_.__/ \___|_|  \_\__,_|_| |_|
+------------------------------------------
+[2026-11-09 16:52:17] [INFO] Received arguments -m kcs -e /data/benchmark/vanilla -n 3 -s 0 -t 95 -x 7200 -o /results/kcs.csv
+[2026-11-09 16:52:17] [INFO] kcs: pfn k8s-cluster-simulator (kcs) module loaded!
+[2026-11-09 16:52:17] [INFO] kcs: Simulation started with mode: kcs
+[2026-11-09 16:52:17] [INFO] kcs: Runs per experiment: 3
+[2026-11-09 16:52:17] [INFO] kcs: Results file: /results/kcs.csv
+[2026-11-09 16:52:17] [INFO] kcs: Cluster config file: /data/benchmark/vanilla/cluster-4.yaml
+[2026-11-09 16:52:17] [INFO] kcs: Node file: /data/benchmark/vanilla/nodes-4.yaml
+[2026-11-09 16:52:17] [INFO] kcs: Pod file: /data/benchmark/vanilla/pods-4.yaml
+[2026-11-09 16:52:17] [INFO] kcs: Starting run 1 for 4 nodes...
+[2026-11-09 16:52:17] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:52:17] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:52:17] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:52:17] [INFO] kcs: Starting container tracking...
+kcs config: 4 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:52:17] [INFO] kcs: Running kcs: nodes-4.yaml + pods-4.yaml (duration 10000000s, gpu 0, horizon 120s)
+[2026-11-09 16:52:17] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:52:18] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:52:18] [INFO] kcs: Starting run 2 for 4 nodes...
+[2026-11-09 16:52:18] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:52:18] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:52:18] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:52:18] [INFO] kcs: Starting container tracking...
+kcs config: 4 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:52:18] [INFO] kcs: Running kcs: nodes-4.yaml + pods-4.yaml (duration 10000000s, gpu 0, horizon 120s)
+[2026-11-09 16:52:18] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:52:19] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:52:19] [INFO] kcs: Starting run 3 for 4 nodes...
+[2026-11-09 16:52:19] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:52:19] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:52:19] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:52:19] [INFO] kcs: Starting container tracking...
+kcs config: 4 nodes -> //modules/kcs/kcs-config.yaml
+[2026-11-09 16:52:19] [INFO] kcs: Running kcs: nodes-4.yaml + pods-4.yaml (duration 10000000s, gpu 0, horizon 120s)
+[2026-11-09 16:52:19] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:52:20] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:52:20] [INFO] kcs: All experiments completed. Results written to: /results/kcs.csv
+[2026-11-09 16:52:20] [INFO] Experiment for kcs completed
+[2026-11-09 16:52:20] [INFO] Deleting all remaining kind clusters
+==> Done. Results in results-repro/kcs-check-20261109/B-placement-benchmark:
+total 24
+drwxr-xr-x. 2 vitor.luiz vitor.luiz   75 Nov  9 17:52 .
+drwxr-xr-x. 5 vitor.luiz vitor.luiz 4096 Nov  9 17:51 ..
+-rw-r--r--. 1 vitor.luiz vitor.luiz  523 Nov  9 17:51 RUN_INFO
+-rw-r--r--. 1 vitor.luiz vitor.luiz    4 Nov  9 17:51 SIM_MODULES
+-rw-r--r--. 1 vitor.luiz vitor.luiz 4273 Nov  9 17:52 harness.log
+-rw-rw-rw-. 1 root       root        220 Nov  9 17:52 kcs.csv

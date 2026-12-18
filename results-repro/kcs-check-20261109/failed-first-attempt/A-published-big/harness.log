@@ -1,0 +1,383 @@
+[2026-11-09 16:53:00] [INFO] Loading modules...
+[2026-11-09 16:53:00] [INFO] Modules loaded: kcs
+[2026-11-09 16:53:00] [INFO] [Run all] - Received arguments: -n 1 -o /tmp -e /data/test
+[2026-11-09 16:53:00] [INFO] Starting experiments for kcs
+[2026-11-09 16:53:00] [INFO] Received arguments -m kcs -e /data/test/vanilla -n 1 -s 0 -t 95 -x -1 -o /tmp/kcs.csv
+[2026-11-09 16:53:00] [INFO] kcs: pfn k8s-cluster-simulator (kcs) module loaded!
+[2026-11-09 16:53:00] [INFO] kcs: Simulation started with mode: kcs
+[2026-11-09 16:53:00] [INFO] kcs: Runs per experiment: 1
+[2026-11-09 16:53:00] [INFO] kcs: Results file: /tmp/kcs.csv
+[2026-11-09 16:53:00] [INFO] kcs: Node file: /data/test/vanilla/nodes-1.yaml
+[2026-11-09 16:53:00] [INFO] kcs: Pod file: /data/test/vanilla/pods-1.yaml
+[2026-11-09 16:53:00] [INFO] kcs: Starting run 1 for 1 nodes...
+[2026-11-09 16:53:00] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:00] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:00] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:00] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:00] [INFO] kcs: Running kcs: nodes-1.yaml + pods-1.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:00] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:00] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:01] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:01] [INFO] kcs: All experiments completed. Results written to: /tmp/kcs.csv
+[2026-11-09 16:53:01] [INFO] Experiment for kcs completed
+[2026-11-09 16:53:01] [INFO] Deleting all remaining kind clusters
+[2026-11-09 16:53:01] [INFO] Loading modules...
+[2026-11-09 16:53:01] [INFO] Modules loaded: kcs
+[2026-11-09 16:53:01] [INFO] [Run all] - Received arguments: -e /data/big -n 3 -s 0 -o /results -t 95 -x 7200
+[2026-11-09 16:53:01] [INFO] Starting experiments for kcs
+[2026-11-09 16:53:01] [INFO] Received arguments -m kcs -e /data/big/vanilla -n 3 -s 0 -t 95 -x 7200 -o /results/kcs.csv
+[2026-11-09 16:53:01] [INFO] kcs: pfn k8s-cluster-simulator (kcs) module loaded!
+[2026-11-09 16:53:01] [INFO] kcs: Simulation started with mode: kcs
+[2026-11-09 16:53:01] [INFO] kcs: Runs per experiment: 3
+[2026-11-09 16:53:01] [INFO] kcs: Results file: /results/kcs.csv
+[2026-11-09 16:53:01] [INFO] kcs: Node file: /data/big/vanilla/nodes-100.yaml
+[2026-11-09 16:53:01] [INFO] kcs: Pod file: /data/big/vanilla/pods-100.yaml
+[2026-11-09 16:53:01] [INFO] kcs: Starting run 1 for 100 nodes...
+[2026-11-09 16:53:01] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:01] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:01] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:01] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:02] [INFO] kcs: Running kcs: nodes-100.yaml + pods-100.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:02] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:02] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:02] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:02] [INFO] kcs: Starting run 2 for 100 nodes...
+[2026-11-09 16:53:02] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:02] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:02] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:02] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:03] [INFO] kcs: Running kcs: nodes-100.yaml + pods-100.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:03] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:03] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:03] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:03] [INFO] kcs: Starting run 3 for 100 nodes...
+[2026-11-09 16:53:03] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:03] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:03] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:03] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:04] [INFO] kcs: Running kcs: nodes-100.yaml + pods-100.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:04] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:04] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:05] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:05] [INFO] kcs: Node file: /data/big/vanilla/nodes-200.yaml
+[2026-11-09 16:53:05] [INFO] kcs: Pod file: /data/big/vanilla/pods-200.yaml
+[2026-11-09 16:53:05] [INFO] kcs: Starting run 1 for 200 nodes...
+[2026-11-09 16:53:05] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:05] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:05] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:05] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:05] [INFO] kcs: Running kcs: nodes-200.yaml + pods-200.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:05] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:05] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:06] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:06] [INFO] kcs: Starting run 2 for 200 nodes...
+[2026-11-09 16:53:06] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:06] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:06] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:06] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:06] [INFO] kcs: Running kcs: nodes-200.yaml + pods-200.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:06] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:06] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:07] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:07] [INFO] kcs: Starting run 3 for 200 nodes...
+[2026-11-09 16:53:07] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:07] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:07] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:07] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:07] [INFO] kcs: Running kcs: nodes-200.yaml + pods-200.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:07] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:07] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:08] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:08] [INFO] kcs: Node file: /data/big/vanilla/nodes-300.yaml
+[2026-11-09 16:53:08] [INFO] kcs: Pod file: /data/big/vanilla/pods-300.yaml
+[2026-11-09 16:53:08] [INFO] kcs: Starting run 1 for 300 nodes...
+[2026-11-09 16:53:08] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:08] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:08] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:08] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:08] [INFO] kcs: Running kcs: nodes-300.yaml + pods-300.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:08] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:08] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:09] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:09] [INFO] kcs: Starting run 2 for 300 nodes...
+[2026-11-09 16:53:09] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:09] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:09] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:09] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:09] [INFO] kcs: Running kcs: nodes-300.yaml + pods-300.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:09] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:10] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:10] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:10] [INFO] kcs: Starting run 3 for 300 nodes...
+[2026-11-09 16:53:10] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:10] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:10] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:10] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:10] [INFO] kcs: Running kcs: nodes-300.yaml + pods-300.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:11] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:11] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:11] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:11] [INFO] kcs: Node file: /data/big/vanilla/nodes-400.yaml
+[2026-11-09 16:53:11] [INFO] kcs: Pod file: /data/big/vanilla/pods-400.yaml
+[2026-11-09 16:53:11] [INFO] kcs: Starting run 1 for 400 nodes...
+[2026-11-09 16:53:11] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:11] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:11] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:11] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:12] [INFO] kcs: Running kcs: nodes-400.yaml + pods-400.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:12] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:12] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:13] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:13] [INFO] kcs: Starting run 2 for 400 nodes...
+[2026-11-09 16:53:13] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:13] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:13] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:13] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:14] [INFO] kcs: Running kcs: nodes-400.yaml + pods-400.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:14] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:14] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:15] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:15] [INFO] kcs: Starting run 3 for 400 nodes...
+[2026-11-09 16:53:15] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:15] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:15] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:15] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:16] [INFO] kcs: Running kcs: nodes-400.yaml + pods-400.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:16] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:16] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:17] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:17] [INFO] kcs: Node file: /data/big/vanilla/nodes-500.yaml
+[2026-11-09 16:53:17] [INFO] kcs: Pod file: /data/big/vanilla/pods-500.yaml
+[2026-11-09 16:53:17] [INFO] kcs: Starting run 1 for 500 nodes...
+[2026-11-09 16:53:17] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:17] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:17] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:17] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:18] [INFO] kcs: Running kcs: nodes-500.yaml + pods-500.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:18] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:18] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:19] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:19] [INFO] kcs: Starting run 2 for 500 nodes...
+[2026-11-09 16:53:19] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:19] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:19] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:19] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:20] [INFO] kcs: Running kcs: nodes-500.yaml + pods-500.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:20] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:20] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:21] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:21] [INFO] kcs: Starting run 3 for 500 nodes...
+[2026-11-09 16:53:21] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:21] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:21] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:21] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:22] [INFO] kcs: Running kcs: nodes-500.yaml + pods-500.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:22] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:22] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:23] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:23] [INFO] kcs: Node file: /data/big/vanilla/nodes-600.yaml
+[2026-11-09 16:53:23] [INFO] kcs: Pod file: /data/big/vanilla/pods-600.yaml
+[2026-11-09 16:53:23] [INFO] kcs: Starting run 1 for 600 nodes...
+[2026-11-09 16:53:23] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:23] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:23] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:23] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:25] [INFO] kcs: Running kcs: nodes-600.yaml + pods-600.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:25] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:25] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:25] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:25] [INFO] kcs: Starting run 2 for 600 nodes...
+[2026-11-09 16:53:25] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:25] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:25] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:25] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:27] [INFO] kcs: Running kcs: nodes-600.yaml + pods-600.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:27] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:27] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:27] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:27] [INFO] kcs: Starting run 3 for 600 nodes...
+[2026-11-09 16:53:27] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:27] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:27] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:27] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:29] [INFO] kcs: Running kcs: nodes-600.yaml + pods-600.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:29] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:29] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:29] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:29] [INFO] kcs: Node file: /data/big/vanilla/nodes-700.yaml
+[2026-11-09 16:53:29] [INFO] kcs: Pod file: /data/big/vanilla/pods-700.yaml
+[2026-11-09 16:53:29] [INFO] kcs: Starting run 1 for 700 nodes...
+[2026-11-09 16:53:29] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:29] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:29] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:29] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:31] [INFO] kcs: Running kcs: nodes-700.yaml + pods-700.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:31] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:31] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:32] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:32] [INFO] kcs: Starting run 2 for 700 nodes...
+[2026-11-09 16:53:32] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:32] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:32] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:32] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:33] [INFO] kcs: Running kcs: nodes-700.yaml + pods-700.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:33] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:33] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:34] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:34] [INFO] kcs: Starting run 3 for 700 nodes...
+[2026-11-09 16:53:34] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:34] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:34] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:34] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:35] [INFO] kcs: Running kcs: nodes-700.yaml + pods-700.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:35] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:35] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:36] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:36] [INFO] kcs: Node file: /data/big/vanilla/nodes-800.yaml
+[2026-11-09 16:53:36] [INFO] kcs: Pod file: /data/big/vanilla/pods-800.yaml
+[2026-11-09 16:53:36] [INFO] kcs: Starting run 1 for 800 nodes...
+[2026-11-09 16:53:36] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:36] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:36] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:36] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:38] [INFO] kcs: Running kcs: nodes-800.yaml + pods-800.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:38] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:38] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:38] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:38] [INFO] kcs: Starting run 2 for 800 nodes...
+[2026-11-09 16:53:38] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:38] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:38] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:38] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:40] [INFO] kcs: Running kcs: nodes-800.yaml + pods-800.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:40] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:40] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:40] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:40] [INFO] kcs: Starting run 3 for 800 nodes...
+[2026-11-09 16:53:40] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:40] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:40] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:40] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:42] [INFO] kcs: Running kcs: nodes-800.yaml + pods-800.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:42] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:42] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:42] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:42] [INFO] kcs: Node file: /data/big/vanilla/nodes-900.yaml
+[2026-11-09 16:53:42] [INFO] kcs: Pod file: /data/big/vanilla/pods-900.yaml
+[2026-11-09 16:53:42] [INFO] kcs: Starting run 1 for 900 nodes...
+[2026-11-09 16:53:42] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:42] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:42] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:42] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:44] [INFO] kcs: Running kcs: nodes-900.yaml + pods-900.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:44] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:44] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:45] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:45] [INFO] kcs: Starting run 2 for 900 nodes...
+[2026-11-09 16:53:45] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:45] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:45] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:45] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:47] [INFO] kcs: Running kcs: nodes-900.yaml + pods-900.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:47] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:47] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:48] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:48] [INFO] kcs: Starting run 3 for 900 nodes...
+[2026-11-09 16:53:48] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:48] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:48] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:48] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:50] [INFO] kcs: Running kcs: nodes-900.yaml + pods-900.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:50] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:50] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:51] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:51] [INFO] kcs: Node file: /data/big/vanilla/nodes-1000.yaml
+[2026-11-09 16:53:51] [INFO] kcs: Pod file: /data/big/vanilla/pods-1000.yaml
+[2026-11-09 16:53:51] [INFO] kcs: Starting run 1 for 1000 nodes...
+[2026-11-09 16:53:51] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:51] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:51] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:51] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:54] [INFO] kcs: Running kcs: nodes-1000.yaml + pods-1000.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:54] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:54] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:54] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:54] [INFO] kcs: Starting run 2 for 1000 nodes...
+[2026-11-09 16:53:54] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:54] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:54] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:54] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:53:57] [INFO] kcs: Running kcs: nodes-1000.yaml + pods-1000.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:53:57] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:53:57] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:53:57] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:53:57] [INFO] kcs: Starting run 3 for 1000 nodes...
+[2026-11-09 16:53:57] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:53:57] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:53:57] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:53:57] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:54:00] [INFO] kcs: Running kcs: nodes-1000.yaml + pods-1000.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:54:00] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:54:00] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:54:00] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:54:00] [INFO] kcs: Node file: /data/big/vanilla/nodes-1100.yaml
+[2026-11-09 16:54:00] [INFO] kcs: Pod file: /data/big/vanilla/pods-1100.yaml
+[2026-11-09 16:54:00] [INFO] kcs: Starting run 1 for 1100 nodes...
+[2026-11-09 16:54:00] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:54:00] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:54:00] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:54:00] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:54:03] [INFO] kcs: Running kcs: nodes-1100.yaml + pods-1100.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:54:03] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:54:03] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:54:03] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:54:03] [INFO] kcs: Starting run 2 for 1100 nodes...
+[2026-11-09 16:54:03] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:54:03] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:54:03] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:54:03] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:54:06] [INFO] kcs: Running kcs: nodes-1100.yaml + pods-1100.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:54:06] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:54:06] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:54:07] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:54:07] [INFO] kcs: Starting run 3 for 1100 nodes...
+[2026-11-09 16:54:07] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:54:07] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:54:07] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:54:07] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:54:09] [INFO] kcs: Running kcs: nodes-1100.yaml + pods-1100.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:54:09] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:54:09] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:54:10] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:54:10] [INFO] kcs: Node file: /data/big/vanilla/nodes-1200.yaml
+[2026-11-09 16:54:10] [INFO] kcs: Pod file: /data/big/vanilla/pods-1200.yaml
+[2026-11-09 16:54:10] [INFO] kcs: Starting run 1 for 1200 nodes...
+[2026-11-09 16:54:10] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:54:10] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:54:10] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:54:10] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:54:12] [INFO] kcs: Running kcs: nodes-1200.yaml + pods-1200.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:54:12] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:54:13] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:54:13] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:54:13] [INFO] kcs: Starting run 2 for 1200 nodes...
+[2026-11-09 16:54:13] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:54:13] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:54:13] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:54:13] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:54:16] [INFO] kcs: Running kcs: nodes-1200.yaml + pods-1200.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:54:16] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:54:16] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:54:16] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:54:16] [INFO] kcs: Starting run 3 for 1200 nodes...
+[2026-11-09 16:54:16] [INFO] kcs: Starting cluster setup...
+[2026-11-09 16:54:16] [INFO] kcs: kcs cgroup ready
+[2026-11-09 16:54:16] [INFO] kcs: Cluster setup successful
+[2026-11-09 16:54:16] [INFO] kcs: Starting container tracking...
+[2026-11-09 16:54:19] [INFO] kcs: Running kcs: nodes-1200.yaml + pods-1200.yaml (duration 60s, gpu 1, horizon 0s)
+[2026-11-09 16:54:19] [WARN] kcs: kcs binary returned non-zero
+[2026-11-09 16:54:19] [INFO] kcs: kcs unscheduled (final pending): 0
+[2026-11-09 16:54:19] [INFO] kcs: kcs cleaned up
+[2026-11-09 16:54:19] [INFO] kcs: All experiments completed. Results written to: /results/kcs.csv
+[2026-11-09 16:54:19] [INFO] Experiment for kcs completed
+[2026-11-09 16:54:19] [INFO] Deleting all remaining kind clusters

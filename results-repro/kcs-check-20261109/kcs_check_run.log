@@ -1,0 +1,13 @@
+=== A-published benchmark 2026-11-09T17:50:06+01:00
+=== A-published benchmark exit 0 2026-11-09T17:50:52+01:00
+=== C-nogpu benchmark 2026-11-09T17:50:52+01:00
+=== C-nogpu benchmark exit 0 2026-11-09T17:51:38+01:00
+=== B-placement benchmark 2026-11-09T17:51:38+01:00
+=== B-placement benchmark exit 0 2026-11-09T17:52:24+01:00
+=== A-published big 2026-11-09T17:52:24+01:00
+=== A-published big exit 0 2026-11-09T17:54:19+01:00
+=== C-nogpu big 2026-11-09T17:54:19+01:00
+=== C-nogpu big exit 0 2026-11-09T18:00:33+01:00
+=== B-placement big 2026-11-09T18:00:33+01:00
+=== B-placement big exit 0 2026-11-09T18:03:33+01:00
+=== ALL DONE 2026-11-09T18:03:33+01:00
