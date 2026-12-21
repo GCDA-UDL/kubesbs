@@ -83,8 +83,8 @@ real k3d on spoofing02 and spoofing-gcd + KWOK, 10–100 nodes, 3 repetitions.
       `anonartifact` bib entry of the paper.
 - [x] **repro-kubesbs, next version (before the anonymous copy)** — prepared 2026-12-18 as
       repro-kubesbs 0.2.0 (commit 5803bf3), freezing KubeSBS v0.5.0 (db4ecd6); all seven
-      tables byte-identical from a fresh clone on Linux. Push and tags (`v0.5.0` here,
-      `v0.2.0` there) wait for the maintainer's OK. Original list: bring in from KubeSBS
+      tables byte-identical from a fresh clone on Linux. Published 2026-12-21 with tags `v0.5.0`
+      (here) and `v0.2.0` (there). Original list: bring in from KubeSBS
       the executable `kube-director.sh`/`kube-run.sh` (a fresh clone failed with exit 126),
       the kcs options and module fix (5080669, 0e537ac), `results-repro/kcs-check-20261109/`
       with `utils/repro/kcs_check_summary.py`, the spoofing02 step-test logs
